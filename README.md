@@ -1,3 +1,9 @@
+ Hi there, I'm Divya!
+ 
+- 💡 I'm working on community projects & solving real-world problems.
+- 🛠 Tech I use: React, Node.js, MongoDB
+- ❤ Love helping people through tech
+- 🌍 From India | 📧 Contact: ambhuredivya@gmail.com
 ## Hi there 👋
 
 <!--
